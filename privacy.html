@@ -27,6 +27,17 @@ tool used by its operator to manage the operator's own YouTube channel(s).</p>
 </table>
 <p>The app also receives an OAuth access token and refresh token from Google so it can act on your behalf.</p>
 
+<h2>2a. TikTok and Instagram</h2>
+<p>If you also connect your own TikTok or Instagram account, the app re-posts videos that are already published on your YouTube channel to that account. It uses:</p>
+<table>
+<tr><th>Platform and permission</th><th>What it is used for</th></tr>
+<tr><td>TikTok <code>user.info.basic</code></td><td>Showing your TikTok username and profile picture in the app before each post, so you can see which account the video goes to.</td></tr>
+<tr><td>TikTok <code>video.publish</code></td><td>Posting a video you approved to your TikTok account, with the visibility (privacy level) you picked for that video in the app.</td></tr>
+<tr><td>Instagram <code>instagram_business_basic</code></td><td>Showing your Instagram username in the app.</td></tr>
+<tr><td>Instagram <code>instagram_business_content_publish</code></td><td>Posting a video you approved as a Reel on your Instagram account.</td></tr>
+</table>
+<p>No followers, messages, comments or statistics are read from TikTok or Instagram. Access tokens are stored like the Google tokens (section 4). You can disconnect at any time in the TikTok or Instagram app settings (“Apps and websites” / “Manage app permissions”) or ask us to delete everything (section 6). The <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> and <a href="https://privacycenter.instagram.com/policy">Meta Privacy Policy</a> also apply.</p>
+
 <h2>3. How the data is used</h2>
 <ul>
 <li>Only to provide the features you see in the app: scheduling uploads, showing your videos, statistics and comments.</li>
@@ -46,6 +57,7 @@ tool used by its operator to manage the operator's own YouTube channel(s).</p>
 <p>To run the app we use these providers, which process data only on our behalf:</p>
 <ul>
 <li><b>Google / YouTube</b> – sign-in, video upload and statistics (<a href="https://policies.google.com/privacy">privacy policy</a>).</li>
+<li><b>TikTok</b> and <b>Meta (Instagram)</b> – only if connected: posting your approved videos to your own accounts.</li>
 <li><b>Anthropic (Claude)</b> – hosting of the app and the automated worker that prepares videos and reads statistics (<a href="https://www.anthropic.com/legal/privacy">privacy policy</a>).</li>
 <li><b>ElevenLabs</b> – text-to-speech for video narration; receives only video scripts, no Google user data (<a href="https://elevenlabs.io/privacy-policy">privacy policy</a>).</li>
 </ul>
